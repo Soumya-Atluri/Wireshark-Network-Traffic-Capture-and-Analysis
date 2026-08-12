@@ -1,34 +1,33 @@
-# Task: Wireshark Network Traffic Capture and Analysis
+# Task : Wireshark Network Traffic Capture and Analysis
 
 ## 📋 Description
 
-Captured live network traffic using Wireshark to analyze real-time packet flows. This task focused on identifying common internet and local network protocols through filtering and inspection of captured data. It provided hands-on experience with packet analysis and network troubleshooting.
+Captured and analyzed network traffic using Wireshark to understand real-time packet communication. This task focused on identifying common network protocols through packet filtering and inspection and provided practical experience in network traffic analysis and troubleshooting.
 
 ## 📡 Protocols Observed
 
-* **TLSv1.2** – Secure web communication (HTTPS)
-* **TCP** – Reliable, connection-oriented protocol
-* **UDP** – Lightweight, connectionless protocol used by services such as DNS and video streaming
-* **NBNS** – NetBIOS Name Service used for resolving device names on local networks
+* **TLSv1.2** – Used for encrypted web communication
+* **TCP** – Reliable, connection-oriented transport protocol
+* **UDP** – Connectionless transport protocol
+* **NBNS** – NetBIOS Name Service used for local network name resolution
 * **ICMP** – Used for network diagnostics and error reporting
-* **DHCP** – Assigns IP addresses and network configuration to devices
-* **ARP** – Resolves IP addresses to MAC addresses
+* **ARP** – Used to resolve IP addresses to MAC addresses on the local network
 
 ## 🧪 What Was Done
 
 * Installed and launched Wireshark
-* Selected the active Wi-Fi/network interface for packet capture
-* Visited websites and ran ping commands to generate network traffic
-* Applied protocol filters such as:
+* Selected the active network interface for packet capture
+* Captured network traffic
+* Generated network traffic by browsing websites and performing network diagnostic activities
+* Applied Wireshark display filters such as:
 
   * `tcp`
   * `udp`
   * `tls`
-  * `icmp`
   * `arp`
-  * `dhcp`
+  * `icmp`
 * Identified and analyzed different network protocols
-* Inspected packet details and communication patterns
+* Inspected packet details and communication information
 * Saved the captured traffic as a `.pcapng` file
 * Documented the observations and findings
 
@@ -36,36 +35,43 @@ Captured live network traffic using Wireshark to analyze real-time packet flows.
 
 ### TCP
 
-Observed TCP packets involved in reliable communication between devices and remote servers.
+TCP packets were observed during communication between the local device and remote servers. The capture included TCP traffic associated with port 443.
 
 ### UDP
 
-Observed UDP traffic used by connectionless network services.
+UDP traffic was observed between the local device and remote destinations. The capture also contained UDP-based network traffic associated with port 443.
 
-### TLS
+### TLSv1.2
 
-Observed TLS traffic associated with encrypted HTTPS communication.
+TLSv1.2 packets were observed during encrypted web communication. The captured traffic included TLS application data associated with HTTPS connections.
 
 ### ARP
 
-Observed ARP requests and replies used to map IP addresses to MAC addresses on the local network.
-
-### DHCP
-
-Observed DHCP traffic related to IP address assignment and network configuration.
+ARP requests and replies were observed on the local network. These packets demonstrated the process of resolving IP addresses to MAC addresses.
 
 ### ICMP
 
-Observed ICMP packets generated during network diagnostic activities such as ping.
+ICMP packets were observed during network diagnostic communication, including destination-unreachable messages present in the capture.
 
 ### NBNS
 
-Observed NBNS traffic used for name resolution within the local network.
+NBNS traffic was observed for local network name-resolution activity.
 
 ## 📁 Files Included
 
 * `network-capture.pcapng` – Captured network traffic file
-* `README.md` –Documentation and analysis
+* `README.md` – Task documentation and analysis
+* `screenshots/` – Screenshots showing protocol filtering and analysis
+
+## 📸 Evidence
+
+The following screenshots were captured during the analysis:
+
+* `01-capture-overview.png` – Overall Wireshark capture
+* `02-tcp.png` – TCP packet filtering
+* `03-udp.png` – UDP packet filtering
+* `04-tls.png` – TLSv1.2 packet filtering
+* `05-arp.png` – ARP request and reply analysis
 
 ## 🛡️ Security & Learning
 
@@ -73,16 +79,16 @@ This task provided practical experience in:
 
 * Network packet capture
 * Protocol identification
-* Packet filtering
+* Wireshark display filters
+* Packet inspection
 * Network troubleshooting
-* Understanding TCP/IP communication
-* Identifying encrypted traffic
-* Analyzing local network protocols
-* Using Wireshark for cybersecurity analysis
+* TCP/IP communication
+* Encrypted traffic analysis
+* Local network protocol analysis
 
 ## ✅ Outcome
 
-Successfully captured and analyzed live network traffic using Wireshark. Multiple protocols including TCP, UDP, TLS, DHCP, ARP, NBNS, and ICMP were identified and analyzed.
+Successfully captured and analyzed network traffic using Wireshark. Multiple protocols including TCP, UDP, TLSv1.2, ARP, NBNS, and ICMP were identified and analyzed using Wireshark display filters.
 
 This task improved practical understanding of network communication, packet inspection, protocol behavior, and basic network troubleshooting.
 
